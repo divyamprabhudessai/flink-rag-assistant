@@ -1,0 +1,393 @@
+[
+ {
+  "question": "How do I enable mini-batch aggregation to reduce state access?",
+  "sources": [
+   "tuning.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "What helps with data skew in a COUNT DISTINCT aggregation?",
+  "sources": [
+   "tuning.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "What is the difference between TIMESTAMP and TIMESTAMP_LTZ?",
+  "sources": [
+   "timezone.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How is daylight saving time handled in window processing?",
+  "sources": [
+   "timezone.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How do I set the session time zone?",
+  "sources": [
+   "timezone.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How can I keep only the first row for each key and remove duplicates?",
+  "sources": [
+   "sql/queries/deduplication.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How do I get the top 5 products by sales in each category?",
+  "sources": [
+   "sql/queries/topn.md",
+   "sql/queries/window-topn.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How do I define a tumbling window in SQL?",
+  "sources": [
+   "sql/queries/window-tvf.md",
+   "sql/queries/window-agg.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "What is the difference between hopping and cumulating windows?",
+  "sources": [
+   "sql/queries/window-tvf.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How can I detect a pattern across a sequence of events?",
+  "sources": [
+   "sql/queries/match_recognize.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How do I join a stream with an external lookup table?",
+  "sources": [
+   "sql/queries/joins.md",
+   "sql/queries/hints.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "What is an interval join?",
+  "sources": [
+   "sql/queries/joins.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How do I retry a lookup join when the dimension row is missing?",
+  "sources": [
+   "sql/queries/hints.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How can I override table options inside a single query?",
+  "sources": [
+   "sql/queries/hints.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How do I see the execution plan of a query?",
+  "sources": [
+   "sql/explain.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How do I collect table statistics for the optimizer?",
+  "sources": [
+   "sql/analyze.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How do I add a column to an existing table?",
+  "sources": [
+   "sql/alter.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How do I declare a watermark when creating a table?",
+  "sources": [
+   "sql/create.md",
+   "concepts/time_attributes.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "What are event time and processing time attributes?",
+  "sources": [
+   "concepts/time_attributes.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "What is a changelog stream and how does a continuous query produce it?",
+  "sources": [
+   "concepts/dynamic_tables.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Why can a streaming query give non-deterministic results?",
+  "sources": [
+   "concepts/determinism.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How do I define a versioned table from a changelog source?",
+  "sources": [
+   "concepts/versioned_tables.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How do I write a user defined scalar function in Java?",
+  "sources": [
+   "functions/udfs.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "What is a table aggregate function?",
+  "sources": [
+   "functions/udfs.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How do I implement a custom connector source for the Table API?",
+  "sources": [
+   "sourcesSinks.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How do I convert a Table into a DataStream?",
+  "sources": [
+   "data_stream_api.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How do I register a Hive catalog?",
+  "sources": [
+   "catalogs.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How can I persist catalog configurations with a catalog store?",
+  "sources": [
+   "catalogs.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How do I start the SQL client and submit a query?",
+  "sources": [
+   "sqlClient.md",
+   "sql/gettingStarted.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How do I connect to Flink with JDBC?",
+  "sources": [
+   "jdbcDriver.md",
+   "sql-gateway/hiveserver2.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "Which REST API does the SQL Gateway expose?",
+  "sources": [
+   "sql-gateway/rest.md",
+   "sql-gateway/overview.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How do I load a module to use Hive built-in functions?",
+  "sources": [
+   "modules.md",
+   "sql/load.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How do I call a stored procedure?",
+  "sources": [
+   "sql/call.md",
+   "procedures.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How do I stop a running job with a savepoint from SQL?",
+  "sources": [
+   "sql/job.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "What does data freshness mean for a materialized table?",
+  "sources": [
+   "materialized-table/overview.md",
+   "materialized-table/statements.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How can I query a table as it was at a past point in time?",
+  "sources": [
+   "sql/queries/time-travel.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How do I compute a running total with an OVER window?",
+  "sources": [
+   "sql/queries/over-agg.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "How do I delete all rows from a table but keep the table?",
+  "sources": [
+   "sql/truncate.md",
+   "sql/delete.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How do I add a JAR file to my SQL session?",
+  "sources": [
+   "sql/jar.md"
+  ],
+  "split": "dev"
+ },
+ {
+  "question": "What does GROUPING SETS do?",
+  "sources": [
+   "sql/queries/group-agg.md"
+  ],
+  "split": "test"
+ },
+ {
+  "question": "How do I bake a chocolate cake?",
+  "sources": [],
+  "split": "dev"
+ },
+ {
+  "question": "Who won the 2022 FIFA World Cup?",
+  "sources": [],
+  "split": "test"
+ },
+ {
+  "question": "What is the capital of Australia?",
+  "sources": [],
+  "split": "dev"
+ },
+ {
+  "question": "How do I reverse a linked list in C++?",
+  "sources": [],
+  "split": "test"
+ },
+ {
+  "question": "What is a good workout plan for beginners?",
+  "sources": [],
+  "split": "dev"
+ },
+ {
+  "question": "How do I centre a div with CSS?",
+  "sources": [],
+  "split": "test"
+ },
+ {
+  "question": "What is the current price of gold?",
+  "sources": [],
+  "split": "dev"
+ },
+ {
+  "question": "How does photosynthesis work?",
+  "sources": [],
+  "split": "test"
+ },
+ {
+  "question": "How do I file an income tax return in India?",
+  "sources": [],
+  "split": "dev"
+ },
+ {
+  "question": "What is the plot of Hamlet?",
+  "sources": [],
+  "split": "test"
+ },
+ {
+  "question": "How do I increase the number of partitions of a Kafka topic?",
+  "sources": [],
+  "split": "dev"
+ },
+ {
+  "question": "How do I tune spark.sql.shuffle.partitions in Apache Spark?",
+  "sources": [],
+  "split": "test"
+ },
+ {
+  "question": "How do I create an IAM policy for an Amazon S3 bucket?",
+  "sources": [],
+  "split": "dev"
+ },
+ {
+  "question": "How do I build a Kibana dashboard?",
+  "sources": [],
+  "split": "test"
+ },
+ {
+  "question": "How do I configure Elasticsearch index lifecycle management?",
+  "sources": [],
+  "split": "dev"
+ },
+ {
+  "question": "How do I write a Dockerfile for a Node.js app?",
+  "sources": [],
+  "split": "test"
+ },
+ {
+  "question": "How do I create a DAG in Apache Airflow?",
+  "sources": [],
+  "split": "dev"
+ },
+ {
+  "question": "What is the Kubernetes command to restart a deployment?",
+  "sources": [],
+  "split": "test"
+ },
+ {
+  "question": "How do I set up MongoDB replica sets?",
+  "sources": [],
+  "split": "dev"
+ },
+ {
+  "question": "How do I write an Apache Beam pipeline in Go?",
+  "sources": [],
+  "split": "test"
+ }
+]

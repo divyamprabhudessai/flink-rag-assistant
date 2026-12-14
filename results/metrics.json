@@ -1,0 +1,26 @@
+{
+  "documents": 91,
+  "chunks": 1939,
+  "vector_retrieval_test": {
+    "questions": 20,
+    "hit_at_1": 0.8,
+    "hit_at_4": 0.9,
+    "mrr_at_4": 0.85
+  },
+  "keyword_baseline_test": {
+    "questions": 20,
+    "hit_at_1": 0.45,
+    "hit_at_4": 0.8,
+    "mrr_at_4": 0.583
+  },
+  "guardrail_test": {
+    "threshold_chosen_on_dev": 0.5,
+    "threshold_used_by_app": 0.5,
+    "out_of_scope_blocked": "9/10",
+    "in_scope_wrongly_blocked": "2/20"
+  },
+  "retrieval_latency_ms": {
+    "p50": 184.6,
+    "p95": 220.4
+  }
+}
