@@ -1,4 +1,6 @@
 chromadb==1.5.9
+tokenizers==0.23.3
+onnxruntime==1.29.0
 google-genai==3.9.0
 streamlit==1.68.0
 scikit-learn==1.9.1
